@@ -1,0 +1,13 @@
+Abas padrão dentro da Ribbon "Assembly"
+
+Essas são algumas das abas (RibbonTabs) normalmente encontradas na Ribbon "Assembly":
+
+Nome da Aba (Label)	ID (InternalName)	Descrição
+Assemble	"id_TabAssemble"	Inserir e posicionar componentes
+Design	"id_TabDesign"	Regras de projeto, engrenagens, conexões
+Model	"id_TabModel"	Criar peças em contexto da montagem
+Inspect	"id_TabInspect"	Ferramentas de análise e inspeção
+Tools	"id_TabTools"	Macros, Add-Ins, iLogic, etc.
+Manage	"id_TabManage"	Gerenciar representação, parâmetros, etc.
+Environments	"id_TabEnvironments"	Soldagem, tubulação, simulação, etc.
+Get Started	"id_TabGetStarted"	(Às vezes presente) Início rápido
